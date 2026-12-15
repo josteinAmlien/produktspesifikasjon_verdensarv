@@ -46,6 +46,12 @@ properties:
     type: string
     format: uri
     description: (Valgfri) global XMI-kilde for produktet (hele datasettet)
+  outputs:
+    type: string
+    description: >-
+      (Valgfri) tilleggsleveranser utover nettsiden, komma-separert (geopackage, postgis,
+      xsd, jsonschema, odcs, pygeoapi, ldproxy). Gjelder alle datakilder som ikke har
+      egen outputs.
   scopes:
     type: array
     minItems: 0
@@ -75,3 +81,8 @@ properties:
         description:
           type: string
           description: Kort beskrivelse av hva scopet dekker og brukes til
+        outputs:
+          type: string
+          description: >-
+            (Valgfri) tilleggsleveranser for denne datakilden, komma-separert. Overstyrer
+            produktets outputs; tom streng betyr ingen tilleggsleveranser.
