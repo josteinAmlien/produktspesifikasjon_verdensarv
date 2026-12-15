@@ -1,0 +1,23 @@
+metadataId: 54e3eb75-f63a-42f1-ae36-3e789753f2a9
+output_directory: produktspesifikasjon
+product_slug: kulturminner_verdensarv
+updated: '2026-12-15'
+scopes:
+- name: '"World Heritage"@en'
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Riksantikvaren/Kulturminner-Verdensarv-1.0.xml
+  generator: xmi
+  description: Datamodell (SOSI UML (XMI))
+  package: EAPK_4A984FF4_649D_43b9_9BA8_078C3791516E
+  package_name: '"World Heritage"@en'
+- name: XMI
+  url: inputs/kulturminner-verdensarv/model.xmi
+  generator: xmi
+  description: Datamodell (SOSI UML (XMI))
+- name: egen modell
+  url: inputs/kulturminner-verdensarv/egen-modell.feature_types.json
+  generator: custom
+  description: Datamodell (Egen datamodell)
+- name: min andre datamodell
+  url: inputs/kulturminner-verdensarv/min-andre-datamodell.feature_types.json
+  generator: custom
+  description: Datamodell (Egen datamodell)
