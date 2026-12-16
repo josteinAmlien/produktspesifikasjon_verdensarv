@@ -8,8 +8,8 @@ scopes:
   generator: custom
   description: Datamodell (SOSI UML (XMI))
 - name: XMI
-  url: inputs/kulturminner-verdensarv/model.xmi
-  generator: xmi
+  url: inputs/kulturminner-verdensarv/xmi.feature_types.json
+  generator: custom
   description: Datamodell (SOSI UML (XMI))
 - name: egen modell
   url: inputs/kulturminner-verdensarv/egen-modell.feature_types.json
