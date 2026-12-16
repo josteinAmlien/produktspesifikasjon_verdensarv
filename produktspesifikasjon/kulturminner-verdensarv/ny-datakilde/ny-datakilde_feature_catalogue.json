@@ -1,0 +1,234 @@
+[
+  {
+    "name": "Buffersone",
+    "description": "En tilstøtende sone inntil/rundt et verdensarvområde som skal gi et ekstra lag av beskyttelse for verdensarven gjennom særlige krav til varsomhet i planleggingen av tiltak i buffersonen.",
+    "attributes": [
+      {
+        "name": "buffersonekategori",
+        "type": "Buffersonekategori",
+        "description": "hvilken kategori en buffer tilhører",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "hvilken kategori en buffer tilhører",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/kulturminner/verdensarvbuffersonekategori"
+        }
+      },
+      {
+        "name": "område",
+        "type": "GM_MultiSurface",
+        "description": "objektets utstrekning\n\n-- Definition --\narea over which an object extends",
+        "cardinality": "1"
+      },
+      {
+        "name": "verdensarvområdeid",
+        "type": "CharacterString",
+        "description": "Buffersonens verdensarvområde",
+        "cardinality": "1"
+      },
+      {
+        "name": "linkBestemmelse",
+        "type": "CharacterString",
+        "description": "link med informasjon om bestemmelse",
+        "cardinality": "0..1"
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "Fellesegenskaper"
+      ],
+      "associations": []
+    },
+    "package": "Kulturminner-Verdensarv-1.0"
+  },
+  {
+    "name": "Verdensarvområde",
+    "description": "Et geografisk definert område med fremragende universell verdi definert av Unesco, som kommer til uttrykk gjennom verdier og kjennetegn (attributter) som ligger til grunn for verdensarvstatusen. Beste vern og forvaltning er påkrevd for å få og opprettholde en verdensarvstatus.",
+    "attributes": [
+      {
+        "name": "område",
+        "type": "GM_MultiSurface",
+        "description": "objektets utstrekning\n\n-- Definition --\narea over which an object extends",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "Flate"
+        }
+      },
+      {
+        "name": "navn",
+        "type": "CharacterString",
+        "description": "ord som noen eller noe kalles ved\n\n-- Definition --\na word or words by which someone or something is designated",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "NAVN"
+        }
+      },
+      {
+        "name": "linkAskeladden",
+        "type": "CharacterString",
+        "description": "link til informasjon i Askeladden (krever innlogging)",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "linkKulturminnesøk",
+        "type": "CharacterString",
+        "description": "link til informasjon i Kulturminnesøk",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "verdensarvområdeid",
+        "type": "CharacterString",
+        "description": "Verdensarvområdeds id",
+        "cardinality": "1"
+      },
+      {
+        "name": "linkUNESCO",
+        "type": "CharacterString",
+        "description": "link til informasjon på UNESCOs nettsider",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "informasjon",
+        "type": "CharacterString",
+        "description": "generell opplysning\n\nMerknad:\nmulighet til å legge inn utfyllende informasjon om objektet",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "INFORMASJON"
+        }
+      }
+    ],
+    "abstract": false,
+    "relationships": {
+      "inheritance": [
+        "Fellesegenskaper"
+      ],
+      "associations": []
+    },
+    "package": "Kulturminner-Verdensarv-1.0"
+  },
+  {
+    "name": "Fellesegenskaper",
+    "description": "abstrakt objekttype som bærer sentrale egenskaper som er anbefalt for bruk i produktspesifikasjoner.\n\nMerknad: Disse egenskapene skal derfor ikke modelleres inn i fagområdemodeller.",
+    "attributes": [
+      {
+        "name": "identifikasjon",
+        "type": "Identifikasjon",
+        "description": "unik identifikasjon av et objekt",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "IDENT"
+        },
+        "attributes": [
+          {
+            "name": "lokalId",
+            "type": "CharacterString",
+            "description": "lokal identifikator av et objekt\n\nMerknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "LOKALID"
+            }
+          },
+          {
+            "name": "navnerom",
+            "type": "CharacterString",
+            "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI\n\nEksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0\n\nMerknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no",
+            "cardinality": "1",
+            "taggedValues": {
+              "SOSI_navn": "NAVNEROM"
+            }
+          },
+          {
+            "name": "versjonId",
+            "type": "CharacterString",
+            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "VERSJONID"
+            }
+          }
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt."
+      },
+      {
+        "name": "oppdateringsdato",
+        "type": "DateTime",
+        "description": "tidspunkt for siste endring på objektet\n\nMerknad:\nOppdateringsdato kan være forskjellig fra datafangsdato ved at data som er registrert kan bufres en kortere eller lengre periode før disse legges inn i datasystemet (databasen).",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "OPPDATERINGSDATO"
+        }
+      },
+      {
+        "name": "datauttaksdato",
+        "type": "DateTime",
+        "description": "dato for uttak fra en database\n\nMerknad:\nSkiller seg fra Kopidato ved at en ikke skiller på om det er uttak fra en originaldatabase eller en kopidatabase.",
+        "cardinality": "0..1"
+      },
+      {
+        "name": "kommune",
+        "type": "Kommunenummer",
+        "description": "nummerering av kommuner i henhold til SSB sin offisielle liste\n\nMerknad: Det presiseres at kommune alltid skal ha 4 siffer, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 siffer.",
+        "cardinality": "0..1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "nummerering av kommuner i henhold til Statistisk sentralbyrå sin offisielle liste samt et utvalg av utgåtte numre\nMerknad: Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer"
+        }
+      },
+      {
+        "name": "kvalitet",
+        "type": "Posisjonskvalitet",
+        "description": "beskrivelse av kvaliteten på stedfestingen\n\nMerknad: Denne er identisk med ..KVALITET i tidligere versjoner av SOSI.",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "KVALITET"
+        },
+        "attributes": [
+          {
+            "name": "målemetode",
+            "type": "Målemetode",
+            "description": "metode for måling i grunnriss (x,y), og høyde (z) når metoden er den samme som ved måling i grunnriss",
+            "cardinality": "1",
+            "valueDomain": {
+              "kind": "codelist",
+              "definition": "metode som ligger til grunn for registrering av posisjon\n\n\n-- Definition - -\nmethod on which registration of position is based",
+              "asDictionary": "true",
+              "codeList": "https://register.geonorge.no/sosi-kodelister/malemetode-kode"
+            },
+            "taggedValues": {
+              "SOSI_navn": "MÅLEMETODE"
+            }
+          },
+          {
+            "name": "nøyaktighet",
+            "type": "Integer",
+            "description": "punktstandardavviket i grunnriss for punkter samt tverravvik for linjer\n\nMerknad:\nOppgitt i cm",
+            "cardinality": "0..1",
+            "taggedValues": {
+              "SOSI_navn": "NØYAKTIGHET"
+            }
+          }
+        ],
+        "typeDescription": "beskrivelse av kvaliteten på stedfestingen.\n\nMerknad: Posisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den er defineret i ISO19157:2013, men er en videreføring av tildligere brukte kvalitetsegenskaper i SOSI."
+      },
+      {
+        "name": "opphav",
+        "type": "CharacterString",
+        "description": "referanse til opphavsmaterialet, kildematerialet, organisasjons/publiseringskilde\n\nMerknad:\nKan også beskrive navn på person og årsak til oppdatering",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "OPPHAV"
+        }
+      }
+    ],
+    "abstract": true,
+    "relationships": {
+      "inheritance": [],
+      "associations": []
+    },
+    "package": "Kulturminner-Verdensarv-1.0"
+  }
+]
