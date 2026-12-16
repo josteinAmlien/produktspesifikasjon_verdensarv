@@ -23,7 +23,7 @@ scopes:
   url: inputs/kulturminner-verdensarv/ny-datakilde.feature_types.json
   generator: custom
   description: ''
-- name: Ny datakilde
+- name: Ny datakilde 6
   url: inputs/kulturminner-verdensarv/model.xmi
   generator: xmi
   description: ''
