@@ -230,5 +230,103 @@
       "associations": []
     },
     "package": "Kulturminner-Verdensarv-1.0"
+  },
+  {
+    "kind": "codelist",
+    "name": "Buffersonekategori",
+    "description": "hvilken kategori en buffer tilhører",
+    "valueDomain": {
+      "kind": "codelist",
+      "definition": "hvilken kategori en buffer tilhører",
+      "asDictionary": "true",
+      "codeList": "https://register.geonorge.no/sosi-kodelister/kulturminner/verdensarvbuffersonekategori"
+    }
+  },
+  {
+    "kind": "datatype",
+    "name": "Identifikasjon",
+    "description": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet.\n\nMerknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer.\n\nMerknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.",
+    "attributes": [
+      {
+        "name": "lokalId",
+        "type": "CharacterString",
+        "description": "lokal identifikator av et objekt\n\nMerknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet.",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "LOKALID"
+        }
+      },
+      {
+        "name": "navnerom",
+        "type": "CharacterString",
+        "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI\n\nEksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0\n\nMerknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no",
+        "cardinality": "1",
+        "taggedValues": {
+          "SOSI_navn": "NAVNEROM"
+        }
+      },
+      {
+        "name": "versjonId",
+        "type": "CharacterString",
+        "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "VERSJONID"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "codelist",
+    "name": "Kommunenummer",
+    "description": "nummerering av kommuner i henhold til Statistisk sentralbyrå sin offisielle liste samt et utvalg av utgåtte numre\nMerknad: Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.",
+    "valueDomain": {
+      "kind": "codelist",
+      "definition": "nummerering av kommuner i henhold til Statistisk sentralbyrå sin offisielle liste samt et utvalg av utgåtte numre\nMerknad: Det presiseres at kommune alltid skal ha 4 sifre, dvs. eventuelt med ledende null. Kommune benyttes for kopling mot en rekke andre registre som også benytter 4 sifre.",
+      "asDictionary": "true",
+      "codeList": "https://register.geonorge.no/sosi-kodelister/inndelinger/inndelingsbase/kommunenummer"
+    }
+  },
+  {
+    "kind": "datatype",
+    "name": "Posisjonskvalitet",
+    "description": "beskrivelse av kvaliteten på stedfestingen.\n\nMerknad: Posisjonskvalitet er ikke konform med  kvalitetsmodellen i ISO slik den er defineret i ISO19157:2013, men er en videreføring av tildligere brukte kvalitetsegenskaper i SOSI.",
+    "attributes": [
+      {
+        "name": "målemetode",
+        "type": "Målemetode",
+        "description": "metode for måling i grunnriss (x,y), og høyde (z) når metoden er den samme som ved måling i grunnriss",
+        "cardinality": "1",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "metode som ligger til grunn for registrering av posisjon\n\n\n-- Definition - -\nmethod on which registration of position is based",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/malemetode-kode"
+        },
+        "taggedValues": {
+          "SOSI_navn": "MÅLEMETODE"
+        }
+      },
+      {
+        "name": "nøyaktighet",
+        "type": "Integer",
+        "description": "punktstandardavviket i grunnriss for punkter samt tverravvik for linjer\n\nMerknad:\nOppgitt i cm",
+        "cardinality": "0..1",
+        "taggedValues": {
+          "SOSI_navn": "NØYAKTIGHET"
+        }
+      }
+    ]
+  },
+  {
+    "kind": "codelist",
+    "name": "Målemetode",
+    "description": "metode som ligger til grunn for registrering av posisjon\n\n\n-- Definition - -\nmethod on which registration of position is based",
+    "valueDomain": {
+      "kind": "codelist",
+      "definition": "metode som ligger til grunn for registrering av posisjon\n\n\n-- Definition - -\nmethod on which registration of position is based",
+      "asDictionary": "true",
+      "codeList": "https://register.geonorge.no/sosi-kodelister/malemetode-kode"
+    }
   }
 ]
