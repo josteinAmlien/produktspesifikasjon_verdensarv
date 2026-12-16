@@ -1,7 +1,7 @@
 metadataId: 54e3eb75-f63a-42f1-ae36-3e789753f2a9
 output_directory: produktspesifikasjon
 product_slug: kulturminner_verdensarv
-updated: '2026-12-15'
+updated: '2026-12-16'
 scopes:
 - name: '"World Heritage"@en'
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Riksantikvaren/Kulturminner-Verdensarv-1.0.xml
