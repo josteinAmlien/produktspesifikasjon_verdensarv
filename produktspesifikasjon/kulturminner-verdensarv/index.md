@@ -76,6 +76,11 @@ logo: "https://register.geonorge.no/data/organizations/974760819_riksantikvaren_
 **Nivå**: dataset
 
 
+### Ny datakilde 6
+
+**Nivå**: dataset
+
+
 ## Datainnhold og struktur
 
 
@@ -129,6 +134,16 @@ logo: "https://register.geonorge.no/data/organizations/974760819_riksantikvaren_
 
 
 ➡️ [Se full datamodell for omfang "Ny datakilde" (diagram per pakke og objektkatalog)](ny-datakilde/objektkatalog.html)
+
+### Datamodell - Ny datakilde 6
+
+
+
+<a href="ny-datakilde-6/ny-datakilde-6_feature_catalogue.png" title="Klikk for stor visning"><img src="ny-datakilde-6/ny-datakilde-6_feature_catalogue.png" alt="Datamodell Ny datakilde 6" style="max-width: 100%; height: auto;" /></a>
+
+
+
+➡️ [Se full datamodell for omfang "Ny datakilde 6" (diagram per pakke og objektkatalog)](ny-datakilde-6/objektkatalog.html)
 
 ## Datakvalitet
 
