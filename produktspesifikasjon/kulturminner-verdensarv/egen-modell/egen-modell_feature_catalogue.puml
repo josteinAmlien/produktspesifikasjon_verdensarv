@@ -1,0 +1,83 @@
+@startuml
+' For wide diagrams, render with: plantuml -DPLANTUML_LIMIT_SIZE=16384 ...
+' The 'scale max' directive below caps the rendered output to prevent the
+' default PlantUML 4096px size limit from cropping the diagram.
+scale max 4000*4000
+
+title Kulturminner - Verdensarv - egen modell - Objekttyper
+
+skinparam backgroundColor #F5F5F5
+skinparam shadowing false
+skinparam RoundCorner 6
+skinparam ArrowColor #6C8198
+skinparam wrapWidth 200
+skinparam class {
+  BackgroundColor #FBF2E8
+  BorderColor #9C8578
+  FontColor #2D201A
+  HeaderBackgroundColor #EFE1D6
+  HeaderFontColor #2D201A
+  AttributeIconSize 0
+}
+skinparam note {
+  BackgroundColor #FFFFFF
+  BorderColor #6C8198
+  FontColor #2D201A
+}
+skinparam stereotypeCBackgroundColor #EAD9CE
+skinparam stereotypeCBorderColor #9C8578
+skinparam stereotypeCFontColor #2D201A
+
+package "Objekttyper" {
+
+  abstract class SOSIObjekt <<featureType>> {
+    + datafangstdato [0..1] : Date
+    + datauttaksdato [0..1] : Date
+    + digitaliseringsmålestokk [0..1] : Integer
+    + endringsflagg [0..1] : Endringsflagg
+    + førsteDatafangstdato [0..1] : Date
+    + førsteDigitaliseringsdato [0..1] : Date
+    + identifikasjon [0..1] : Identifikasjon
+    + informasjon [0..*] : CharacterString
+    + kommune [0..*] : Kommunenummer
+    + kopidata [0..1] : Kopidata
+    + kvalitet [0..1] : Posisjonskvalitet
+    + link [0..*] : Link
+    + medium [0..1] : Medium
+    + nøyaktighetsklasse [0..1] : Nøyaktighetsklasse
+    + oppdateringsdato [0..1] : Date
+    + opphav [0..1] : CharacterString
+    + prosesshistorie [0..*] : CharacterString
+    + registreringsversjon [0..1] : Registreringsversjon
+    + status [0..1] : Status
+    + stedfestingVerifisert [0..1] : Boolean
+    + verifiseringsdato [0..1] : Date
+  }
+
+  class Endringsflagg <<dataType>> {
+    + tidspunktEndring [1] : Date
+    + typeEndring [1] : TypeEndring
+  }
+
+  class Identifikasjon <<dataType>> {
+    + lokalId [1] : CharacterString
+    + navnerom [1] : CharacterString
+    + versjonId [0..1] : CharacterString
+  }
+
+  class Kopidata <<dataType>> {
+    + kopidato [1] : Date
+    + områdeId [1] : Integer
+    + originalDatavert [1] : CharacterString
+  }
+
+  class Posisjonskvalitet <<dataType>> {
+    + datafangstmetode [1] : Datafangstmetode
+    + nøyaktighet [0..1] : Integer
+    + synbarhet [0..1] : Synbarhet
+    + datafangstmetodeHøyde [0..1] : Datafangstmetode
+    + nøyaktighetHøyde [0..1] : Integer
+  }
+}
+
+@enduml

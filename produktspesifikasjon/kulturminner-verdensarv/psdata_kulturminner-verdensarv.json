@@ -1,0 +1,120 @@
+{
+  "overview": "Denne produktspesifikasjonen er autogenerert fra metadata i Geonorge og datamodell fra SOSI modellregister og/eller OGC API Features. Noe ekstra informasjon kan ha blitt lagt til gjennom manuell prosess. Produktspesifikasjonen er i henhold til standarden: 'Geografisk informasjon - Dataproduktspesifikasjoner' (ISO19131:2022)",
+  "title": "Kulturminner - Verdensarv",
+  "format": "text/html",
+  "date": {
+    "creation": "2026-06-17",
+    "revision": "2026-06-17"
+  },
+  "contact": {
+    "organizationName": "Riksantikvaren",
+    "logo": "https://register.geonorge.no/data/organizations/974760819_riksantikvaren_liten.png",
+    "electronicMailAddress": "datatjenester@ra.no",
+    "role": "owner"
+  },
+  "identificationSection": {
+    "title": "Kulturminner - Verdensarv",
+    "abstract": "...",
+    "uniqueId": "54e3eb75-f63a-42f1-ae36-3e789753f2a9",
+    "contact": [
+      {
+        "organizationName": "Riksantikvaren",
+        "electronicMailAddress": "datatjenester@ra.no",
+        "role": "owner"
+      },
+      {
+        "organizationName": "Riksantikvaren",
+        "electronicMailAddress": "datatjenester@ra.no",
+        "role": "pointOfContact"
+      },
+      {
+        "organizationName": "Riksantikvaren",
+        "electronicMailAddress": "datatjenester@ra.no",
+        "role": "publisher"
+      }
+    ],
+    "date": {
+      "creation": "2026-06-17",
+      "publication": "2026-06-17",
+      "revision": "2026-06-17"
+    }
+  },
+  "scopeSection": [
+    {
+      "specificationScope": {
+        "scopeIdentification": "Hele datasettet",
+        "level": "dataset",
+        "levelDescription": "Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "World Heritage\"@en",
+        "level": "dataset",
+        "levelDescription": "Datamodell (SOSI UML (XMI))"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "XMI",
+        "level": "dataset",
+        "levelDescription": "Datamodell (SOSI UML (XMI))"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "egen modell",
+        "level": "dataset",
+        "levelDescription": "Datamodell (Egen datamodell)"
+      }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "min andre datamodell",
+        "level": "dataset",
+        "levelDescription": "Datamodell (Egen datamodell)"
+      }
+    }
+  ],
+  "dataQualitySection": {
+    "scope": {
+      "level": "dataset"
+    }
+  },
+  "metadataSection": {
+    "metadataStandard": "ISO19115",
+    "metadataStandardVersion": "2003",
+    "metadataDate": "2026-06-17",
+    "language": "nor",
+    "contact": {
+      "organizationName": "Riksantikvaren",
+      "logo": "https://register.geonorge.no/data/organizations/974760819_riksantikvaren_liten.png",
+      "electronicMailAddress": "datatjenester@ra.no",
+      "role": "pointOfContact"
+    },
+    "metadataIdentifier": {
+      "authority": "Geonorge",
+      "code": "54e3eb75-f63a-42f1-ae36-3e789753f2a9",
+      "codeSpace": "https://kartkatalog.geonorge.no/metadata/",
+      "metadataLinkage": "https://kartkatalog.geonorge.no/metadata/54e3eb75-f63a-42f1-ae36-3e789753f2a9"
+    }
+  },
+  "chapterAutofill": {
+    "om_spesifikasjonen": 4,
+    "om_produktet": 10,
+    "formaal": 0,
+    "bruksomraade": 0,
+    "omfang": 48,
+    "datainnhold_og_struktur": 0,
+    "referansesystem": 0,
+    "datakvalitet": 1,
+    "datafangst_og_produksjon": 0,
+    "vedlikehold": 0,
+    "presentasjon": 0,
+    "leveranse": 0,
+    "metadata": 12,
+    "tilleggsinformasjon": 0,
+    "datamodell": 2952
+  },
+  "specificationContact": "Riksantikvaren, [datatjenester@ra.no](mailto:datatjenester@ra.no)"
+}
