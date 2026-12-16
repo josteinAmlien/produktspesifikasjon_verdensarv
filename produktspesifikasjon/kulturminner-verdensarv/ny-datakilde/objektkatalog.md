@@ -1,6 +1,10 @@
 ### Datamodell
 
-**Kilde:** [SOSI UML XMI-fil](inputs/kulturminner-verdensarv/model.xmi)
+**Kilde:** [JSON Schema](inputs/kulturminner-verdensarv/ny-datakilde.feature_types.json)
+
+
+
+
 
 <a href="ny-datakilde_feature_catalogue.png" title="Klikk for stor visning"><img src="ny-datakilde_feature_catalogue.png" alt="Datamodell Ny datakilde" style="max-width: 100%; height: auto;" /></a>
 
