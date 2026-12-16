@@ -21,7 +21,3 @@ scopes:
   url: inputs/kulturminner-verdensarv/min-andre-datamodell.feature_types.json
   generator: custom
   description: Datamodell (Egen datamodell)
-- name: Ny datakilde
-  url: ''
-  generator: ogc_feature_api
-  description: ogc APIF
