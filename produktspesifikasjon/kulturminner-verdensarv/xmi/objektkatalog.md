@@ -1,6 +1,10 @@
 ### Datamodell
 
-**Kilde:** [SOSI UML XMI-fil](inputs/kulturminner-verdensarv/model.xmi)
+**Kilde:** [JSON Schema](inputs/kulturminner-verdensarv/xmi.feature_types.json)
+
+
+
+
 
 <a href="xmi_feature_catalogue.png" title="Klikk for stor visning"><img src="xmi_feature_catalogue.png" alt="Datamodell XMI" style="max-width: 100%; height: auto;" /></a>
 

@@ -74,6 +74,12 @@
         "level": "dataset",
         "levelDescription": "Datamodell (Egen datamodell)"
       }
+    },
+    {
+      "specificationScope": {
+        "scopeIdentification": "Ny datakilde",
+        "level": "dataset"
+      }
     }
   ],
   "dataQualitySection": {
@@ -104,7 +110,7 @@
     "om_produktet": 10,
     "formaal": 0,
     "bruksomraade": 0,
-    "omfang": 48,
+    "omfang": 51,
     "datainnhold_og_struktur": 0,
     "referansesystem": 0,
     "datakvalitet": 1,
@@ -114,7 +120,7 @@
     "leveranse": 0,
     "metadata": 12,
     "tilleggsinformasjon": 0,
-    "datamodell": 2952
+    "datamodell": 3622
   },
   "specificationContact": "Riksantikvaren, [datatjenester@ra.no](mailto:datatjenester@ra.no)"
 }

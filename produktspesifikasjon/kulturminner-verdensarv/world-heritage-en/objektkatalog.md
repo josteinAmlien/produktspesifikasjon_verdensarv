@@ -1,6 +1,10 @@
 ### Datamodell
 
-**Kilde:** [SOSI UML XMI-fil](https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Riksantikvaren/Kulturminner-Verdensarv-1.0.xml)
+**Kilde:** [JSON Schema](inputs/kulturminner-verdensarv/world-heritage-en.feature_types.json)
+
+
+
+
 
 <a href="world-heritage-en_feature_catalogue.png" title="Klikk for stor visning"><img src="world-heritage-en_feature_catalogue.png" alt="Datamodell World Heritage"@en" style="max-width: 100%; height: auto;" /></a>
 
