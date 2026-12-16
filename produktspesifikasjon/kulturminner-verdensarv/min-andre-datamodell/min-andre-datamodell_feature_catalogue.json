@@ -1,0 +1,76 @@
+[
+  {
+    "name": "Fellesegenskaper",
+    "description": "abstrakt objekttype som bærer sentrale egenskaper som er anbefalt for bruk i produktspesifikasjoner. ",
+    "abstract": true,
+    "attributes": [
+      {
+        "name": "identifikasjon",
+        "type": "Identifikasjon",
+        "cardinality": "1",
+        "description": "unik identifikasjon av et objekt ",
+        "attributes": [
+          {
+            "name": "lokalId",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "lokal identifikator av et objekt Merknad: Det er dataleverendørens ansvar å sørge for at den lokale identifikatoren er unik innenfor navnerommet. For FKB-data benyttes UUID som lokalId."
+          },
+          {
+            "name": "navnerom",
+            "type": "CharacterString",
+            "cardinality": "1",
+            "description": "navnerom som unikt identifiserer datakilden til et objekt, anbefales å være en http-URI Eksempel: http://data.geonorge.no/SentraltStedsnavnsregister/1.0 Merknad : Verdien for nanverom vil eies av den dataprodusent som har ansvar for de unike identifikatorene og må være registrert i data.geonorge.no eller data.norge.no"
+          },
+          {
+            "name": "versjonId",
+            "type": "CharacterString",
+            "cardinality": "0..1",
+            "description": "identifikasjon av en spesiell versjon av et geografisk objekt (instans)"
+          }
+        ],
+        "typeDescription": "Unik identifikasjon av et objekt i et datasett, forvaltet av den ansvarlige produsent/forvalter, og kan benyttes av eksterne applikasjoner som stabil referanse til objektet. Merknad 1: Denne objektidentifikasjonen må ikke forveksles med en tematisk objektidentifikasjon, slik som f.eks bygningsnummer. Merknad 2: Denne unike identifikatoren vil ikke endres i løpet av objektets levetid, og ikke gjenbrukes i andre objekt.",
+        "standardType": "Identifikasjon"
+      },
+      {
+        "name": "oppdateringsdato",
+        "type": "DateTime",
+        "cardinality": "1",
+        "description": "tidspunkt for siste endring på objektet "
+      },
+      {
+        "name": "datafangstdato",
+        "type": "Date",
+        "cardinality": "1",
+        "description": "dato når objektet siste gang ble registrert/observert/målt i terrenget "
+      },
+      {
+        "name": "verifiseringsdato",
+        "type": "Date",
+        "cardinality": "0..1",
+        "description": "dato når dataene er fastslått å være i samsvar med virkeligheten. "
+      },
+      {
+        "name": "registreringsversjon",
+        "type": "Registreringsversjon",
+        "cardinality": "0..1",
+        "description": "angivelse av hvilken produktspesifikasjon som er utgangspunkt for dataene",
+        "valueDomain": {
+          "kind": "codelist",
+          "definition": "FKB-verjson som ligger til grunn for registrering. Mest relevant for data som er fotogrammetrisk registrert.",
+          "asDictionary": "true",
+          "codeList": "https://register.geonorge.no/sosi-kodelister/fkb/generell/5.0/registreringsversjon",
+          "listedValues": []
+        },
+        "standardType": "Registreringsversjon"
+      },
+      {
+        "name": "informasjon",
+        "type": "CharacterString",
+        "cardinality": "0..1",
+        "description": "generell opplysning. Merknad FKB: Mulighet til å legge inn utfyllende informasjon om objektet. Egenskapen bør bare brukes til å legge inn ekstra informasjon om enkeltobjekter. Egenskapen bør ikke brukes til å systematisk angi ekstrainformasjon om mange/alle objekter i et datasett."
+      }
+    ],
+    "standardType": "Fellesegenskaper"
+  }
+]
